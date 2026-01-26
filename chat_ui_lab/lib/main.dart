@@ -1,10 +1,7 @@
 import 'package:flutter/material.dart';
 import 'screens/chat_screens.dart';  // ← Points to FULL chat screen
-import 'package:flutter_gemini/flutter_gemini.dart';
 
-void main() async {
-  WidgetsFlutterBinding.ensureInitialized();
-  await Gemini.init(apiKey: ' ');
+void main() {
   runApp(ChatApp());
 }
 
@@ -12,9 +9,9 @@ class ChatApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'AI Chat with Gemini',
+      title: 'Chat UI Lab - Complete ✅',
       theme: ThemeData(
-        primarySwatch: Colors.pink,
+        primarySwatch: Colors.blue,
         useMaterial3: true,
       ),
       home: ChatScreen(),  // ← Uses your FULL ChatScreen
